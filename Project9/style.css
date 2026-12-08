@@ -1,0 +1,134 @@
+@charset "UTF-8";
+
+:root {
+    --color01: #0c1320;
+    --color02: #1e293b;
+    --color03: #2563eb;
+    --color04: #f8fafc;
+    --color05: #cbd5e1;
+    --color06: #86efac;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color04);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header, nav {
+    background-color: var(--color01);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--color02);
+    color: white;
+    padding: 8px;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+main section {
+    margin: 20px 0;
+}
+
+main h2 {
+    padding: 15px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.game-card {
+    display: inline-block;
+    width: 90%;
+    max-width: 280px;
+    vertical-align: top;
+    background-color: var(--color02);
+    color: var(--color04);
+    margin: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.game-card img {
+    height: 350px;
+    object-fit: cover;
+}
+
+#popular {
+    text-align: center;
+}
+
+footer {
+    background-color: var(--color03);
+    color: var(--color05);
+    padding: 5px;
+    text-align: center;
+}
+
+#featured {
+    background-color: var(--color02);
+    color: var(--color04);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+#featured article {
+    background-color: var(--color02);
+    color: var(--color04);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+article h3 {
+    padding: 10px;
+}
+
+article p {
+    padding: 5px;
+}
+
+.game-button {
+    text-align: right;
+    padding: 15px;
+}
+
+.game-button a {
+    display: inline-block;
+    background-color: var(--color03);
+    color: var(--color04);
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.price {
+    color: var(--color06);
+    font-weight: bold;
+}
+
