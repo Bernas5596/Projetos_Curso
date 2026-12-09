@@ -1,0 +1,150 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Cabeçalho: #172033;
+    --Navegação: #26364d;
+    --Fundo-Página: #f1f5f9;
+    --Fundo-Artigos: #ffffff;
+    --Fundo-Aside: #e2e8f0;
+    --Links: #2563eb;
+    --Textos-Secundários: #475569;
+}
+
+body {
+    background-color: var(--Fundo-Página);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    background-color: var(--Cabeçalho);
+
+}
+
+header h1, header p {
+    color: white;
+    padding: 5px;
+}
+
+header, nav {
+    text-align: center;
+    padding: 10px;
+}
+
+nav {
+    background-color: var(--Navegação);
+    border-radius: 5px;
+}
+
+nav a {
+    background-color: var(--Links);
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+
+.links  {
+    display: block;
+    text-align: center;
+    color: var(--Links);
+    text-decoration: none;
+    padding: 5px;
+}
+
+#latest img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+#latest {
+    text-align: center;
+    padding: 5px;
+    margin: 5px;
+}
+
+#latest article {
+    width: 100%;
+}
+
+#latest h2 {
+    padding: 10px;
+    font-size: 1.3em;
+    box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.226);
+}
+
+.category {
+    color: #2563eb;
+    padding: 5px;
+}
+
+.date {
+    text-align: center;
+    padding: 5px;
+    color: var(--Textos-Secundários);
+}
+
+.news-card {
+    background-color: var(--Fundo-Artigos);
+    border-radius: 10px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.news-card img {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    height: auto;
+    padding: 10px;
+}
+
+.news-info {
+    display: inline-block;
+    vertical-align: top;
+    width: 65%;
+    padding: 10px;
+}
+
+#recent {
+    width: 65%;
+}
+
+#recent, aside {
+    display: inline-block;
+    vertical-align: top;
+}
+
+aside {
+    width: 30%;
+    background-color: var(--Fundo-Aside);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+aside h2 {
+    padding: 10px 0;
+    font-size: 1.3em;
+}
+
+aside ul {
+    list-style-type: none;
+}
+
+aside li {
+    padding: 10px 0;
+    border-bottom: 1px solid #cbd5e1;
+}
